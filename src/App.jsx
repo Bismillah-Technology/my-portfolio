@@ -12,7 +12,9 @@ import { Helmet, HelmetProvider } from "react-helmet-async";
 import { motion, AnimatePresence } from "framer-motion";
 import "./App.css";
 
+
 const EMAIL = "kutabshaiawan786@gmail.com";
+
 
 const practiceAreas = [
   {
@@ -1247,7 +1249,7 @@ export default function App() {
 }
 
 
-
+// gfghhggh
 // import React from "react";
 // import {
 //   BrowserRouter,
