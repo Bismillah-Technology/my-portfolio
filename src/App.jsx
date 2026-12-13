@@ -177,12 +177,14 @@ function ScrollToTop() {
   return null;
 }
 
+
 function Header() {
   const [menuOpen, setMenuOpen] = useState(false);
+  const location = useLocation();
 
   useEffect(() => {
     setMenuOpen(false);
-  }, [useLocation().pathname]);
+  }, [location.pathname]);
 
   const links = [
     { to: "/", label: "Home" },
@@ -228,6 +230,7 @@ function Header() {
               {link.label}
             </NavLink>
           ))}
+
           <Link to="/contact" className="button button-small nav-cta">
             Request Consultation <span>↗</span>
           </Link>
@@ -236,6 +239,7 @@ function Header() {
     </header>
   );
 }
+
 
 function SectionHeading({ eyebrow, title, description, centered = false }) {
   return (
