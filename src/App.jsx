@@ -26,6 +26,7 @@ import Cars from "./Cars";
 import Property from "./Property";
 import VisaServices from "./VisaServices";
 import AppLockerTerms from "./AppLockerTerms";
+import PrivacyPolicyAICamera from "./PrivacyPolicyAICamera";
 
 // =====================================================
 // APPLICATION PORTFOLIO
@@ -1891,6 +1892,8 @@ export default function App() {
             <Route path="/visa-services" element={<VisaServices />} />
 
             <Route path="/property" element={<Property />} />
+
+            <Route path="/privacy-policy-ai-camera" element={<PrivacyPolicyAICamera />} />
 
             {/* 404 - KEEP LAST */}
             <Route path="*" element={<NotFound />} />
