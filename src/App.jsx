@@ -1882,14 +1882,16 @@ export default function App() {
             />
 
             <Route path="/sports-products" element={<SportsProducts />} />
-// Inside Routes
-<Route
-  path="/app-locker-terms-and-conditions"
-  element={<AppLockerTerms />}
-/>
-<Route path="/cars" element={<Cars />} />
-<Route path="/visa-services" element={<VisaServices />} />
-<Route path="/property" element={<Property />} />
+
+             {/* Inside Routes */}
+            <Route path="/app-locker-terms-and-conditions" element={<AppLockerTerms />} />
+
+            <Route path="/cars" element={<Cars />} />
+
+            <Route path="/visa-services" element={<VisaServices />} />
+
+            <Route path="/property" element={<Property />} />
+
             {/* 404 - KEEP LAST */}
             <Route path="*" element={<NotFound />} />
           </Routes>
