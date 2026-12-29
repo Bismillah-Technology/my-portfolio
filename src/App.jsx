@@ -25,6 +25,8 @@ import SportsProducts from "./SportsProducts";
 import Cars from "./Cars";
 import Property from "./Property";
 import VisaServices from "./VisaServices";
+import AppLockerTerms from "./AppLockerTerms";
+
 // =====================================================
 // APPLICATION PORTFOLIO
 // =====================================================
@@ -1880,7 +1882,11 @@ export default function App() {
             />
 
             <Route path="/sports-products" element={<SportsProducts />} />
-
+// Inside Routes
+<Route
+  path="/app-locker-terms-and-conditions"
+  element={<AppLockerTerms />}
+/>
 <Route path="/cars" element={<Cars />} />
 <Route path="/visa-services" element={<VisaServices />} />
 <Route path="/property" element={<Property />} />
