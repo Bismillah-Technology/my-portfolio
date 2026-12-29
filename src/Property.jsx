@@ -428,7 +428,39 @@ export default function Property() {
             Residential, commercial and investment property options.
             Contact us with your requirements to check current availability.
           </p>
+<div style={styles.grid}>
+  {propertyTypes.map((item) => (
+    <article key={item.name} style={styles.card}>
+      <div
+        style={{
+          padding: "25px 20px 0",
+          fontSize: 42,
+        }}
+      >
+        {item.icon}
+      </div>
 
+      <div style={styles.cardBody}>
+        <h3 style={styles.cardTitle}>
+          {item.name}
+        </h3>
+
+        <p style={styles.description}>
+          {item.description}
+        </p>
+
+        <a
+          href={propertyMessage("buy", item.name)}
+          target="_blank"
+          rel="noopener noreferrer"
+          style={styles.cardButton}
+        >
+          Explore Property
+        </a>
+      </div>
+    </article>
+  ))}
+</div>
           <div style={styles.grid}>
             {types.map((item) => (
               <article key={item.title} style={styles.card}>
